@@ -1,0 +1,12 @@
+description: Lua is a powerful, efficient, lightweight, embeddable scripting language (ESP-IDF component)
+license: Lua license
+url: https://www.lua.org
+version: 5.4.8
+
+files:
+  exclude:
+    - "lua/luaconf.h"
+
+dependencies:
+  idf:
+    version: ">=4.1.0"
